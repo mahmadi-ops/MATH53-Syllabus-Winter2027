@@ -348,13 +348,13 @@
 
     <p>
       Your course total is the sum of your scores on the five components in
-      <xref ref="table-components"/>, out of <m>100</m> points:
+      <xref ref="table-components"/>, out of 100 points:
       <md>
         <mrow>\text{Total} \amp = \text{Exam 1} + \text{Exam 2} + \text{Exam 3}</mrow>
         <mrow>\amp \quad {} + \text{Final Exam} + \text{Assignments}.</mrow>
       </md>
-      The three midterms are worth <m>20</m> points each, the final exam
-      <m>30</m> points, and the assignments <m>10</m> points. Your total
+      The three midterms are worth 20 points each, the final exam
+      30 points, and the assignments 10 points. Your total
       becomes a letter grade with the percentage ranges in
       <xref ref="table-letter-grades"/>.
     </p>
@@ -370,18 +370,18 @@
           <cell>Score</cell>
           <cell>Points</cell>
         </row>
-        <row><cell>Exam #1</cell><cell><m>16/20</m></cell><cell><m>16</m></cell></row>
-        <row><cell>Exam #2</cell><cell><m>18/20</m></cell><cell><m>18</m></cell></row>
-        <row><cell>Exam #3</cell><cell><m>15/20</m></cell><cell><m>15</m></cell></row>
-        <row><cell>Final Exam</cell><cell><m>25/30</m></cell><cell><m>25</m></cell></row>
-        <row bottom="minor"><cell>Assignments</cell><cell><m>9/10</m></cell><cell><m>9</m></cell></row>
-        <row><cell>Total (out of 100)</cell><cell/><cell><m>83</m> (B)</cell></row>
+        <row><cell>Exam #1</cell><cell>16/20</cell><cell>16</cell></row>
+        <row><cell>Exam #2</cell><cell>18/20</cell><cell>18</cell></row>
+        <row><cell>Exam #3</cell><cell>15/20</cell><cell>15</cell></row>
+        <row><cell>Final Exam</cell><cell>25/30</cell><cell>25</cell></row>
+        <row bottom="minor"><cell>Assignments</cell><cell>9/10</cell><cell>9</cell></row>
+        <row><cell>Total (out of 100)</cell><cell/><cell>83 (B)</cell></row>
       </tabular>
     </table>
 
     <figure xml:id="figure-grade-calculator">
       <caption>Enter your scores to see your course grade. Leave a box empty
-      for an exam you have not taken yet: empty boxes count as <m>0</m>, so
+      for an exam you have not taken yet: empty boxes count as 0, so
       the total shown is the lowest the scores you entered can give, and your
       letter grade appears once all five scores are entered. While the final
       is still to come, the calculator lists the final exam score each letter

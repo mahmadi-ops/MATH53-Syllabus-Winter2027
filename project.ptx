@@ -4,17 +4,17 @@
 <!-- PDF. See https://pretextbook.org/doc/guide/html/processing-CLI.html   -->
 <!-- Both take the look of the MATH 53 notes. For the site that is         -->
 <!-- assets/custom.css and assets/custom.js, copied from the notes. For    -->
-<!-- the PDF it is the LaTeX below: Pagella text, Palatino mathematics,    -->
-<!-- and links in the notes' olive. The \If tests keep the PDF building    -->
-<!-- (in LaTeX's default font) on a computer without those fonts.          -->
+<!-- the PDF it is the LaTeX below: text in TeX Gyre Pagella, read from    -->
+<!-- assets/fonts/ (GitHub's build machine need not have the font), and    -->
+<!-- links in the notes' olive. Do not load mathpazo here: its fonts are   -->
+<!-- missing on that machine, and the PDF, and so the site, would fail.    -->
 <project ptx-version="2">
   <targets>
     <target name="web" format="html">
       <stringparams html.css.extra="external/custom.css" html.js.extra="external/custom.js" />
     </target>
     <target name="print" format="pdf" output-filename="math53-syllabus-winter2027.pdf">
-      <stringparams latex.preamble.late="\IfFileExists{mathpazo.sty}{\usepackage{mathpazo}}{}
-        \IfFontExistsTF{texgyrepagella-regular.otf}{\setmainfont{texgyrepagella}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]}{}
+      <stringparams latex.preamble.late="\IfFileExists{external/fonts/texgyrepagella-regular.otf}{\setmainfont{texgyrepagella}[Path=external/fonts/, Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]}{}
         \definecolor{bookolive}{HTML}{4A5D23}
         \hypersetup{colorlinks=true, linkcolor=bookolive, citecolor=bookolive, filecolor=bookolive, urlcolor=bookolive}" />
     </target>

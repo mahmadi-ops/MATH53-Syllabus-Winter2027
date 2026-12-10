@@ -9,3 +9,6 @@ License variant: https://www.gust.org.pl/projects/e-foundry/licenses
 
 The matching math font, MathJax-Pagella, is loaded from the MathJax CDN
 by ../custom.js rather than hosted here.
+
+The .otf files are the same four fonts in their original format. Only the PDF
+uses them; see ../../project.ptx.
