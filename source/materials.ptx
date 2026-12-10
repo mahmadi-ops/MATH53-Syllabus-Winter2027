@@ -2,26 +2,35 @@
 <section xml:id="materials">
   <title>Textbook and Lecture Notes</title>
 
-  <p>
-    <dl>
-      <li>
-        <title>Title</title>
-        <p><pubtitle>Linear Algebra and Its Applications</pubtitle></p>
-      </li>
-      <li>
-        <title>Authors</title>
-        <p>David C. Lay, Judi J. McDonald, and Steven R. Lay</p>
-      </li>
-      <li>
-        <title>Edition</title>
-        <p>6th edition (not the Global Edition)</p>
-      </li>
-      <li>
-        <title>ISBN</title>
-        <p>9780135851258</p>
-      </li>
-    </dl>
-  </p>
+  <!-- The details on the left, the cover on the right, as in the Spring 2026
+       syllabus. -->
+  <sidebyside widths="70% 24%" margins="0%" valign="middle">
+    <stack>
+      <p>
+        <dl width="narrow">
+          <li>
+            <title>Title</title>
+            <p><pubtitle>Linear Algebra and Its Applications</pubtitle></p>
+          </li>
+          <li>
+            <title>Authors</title>
+            <p>David C. Lay, Judi J. McDonald, and Steven R. Lay</p>
+          </li>
+          <li>
+            <title>Edition</title>
+            <p>6th edition (not the Global Edition)</p>
+          </li>
+          <li>
+            <title>ISBN</title>
+            <p>9780135851258</p>
+          </li>
+        </dl>
+      </p>
+    </stack>
+    <image source="textbook-cover.png">
+      <shortdescription>Cover of Linear Algebra and Its Applications, sixth edition, by David C. Lay, Steven R. Lay, and Judi J. McDonald</shortdescription>
+    </image>
+  </sidebyside>
 
   <p>
     <alert>The textbook is required.</alert> The assignment problems are taken
