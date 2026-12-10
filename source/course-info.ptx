@@ -3,29 +3,25 @@
   <title>General Course Information</title>
 
   <introduction>
-    <figure xml:id="fig-topics">
-      <caption>A tour of MATH 13: space curves, surfaces, and the tangent
-      planes and gradients we will use to study them.</caption>
-      <image source="IMG_9751.jpeg" width="92%">
-        <shortdescription>A guide welcoming you to floating islands built from the curves and surfaces studied in MATH 13</shortdescription>
+    <figure xml:id="fig-span-and-cube">
+      <caption>Two pictures from the lecture notes. Left: the combinations of
+      two vectors fill a plane (<url href="https://mahmadi-ops.github.io/MATH-53/sec-subspaces.html">Section 5.1</url>).
+      Right: a matrix turns the unit cube, drawn dashed, into a slanted box
+      (<url href="https://mahmadi-ops.github.io/MATH-53/sec-gram-schmidt.html">Section 10.4</url>), and the
+      determinant of the matrix gives the volume of the box
+      (<url href="https://mahmadi-ops.github.io/MATH-53/sec-determinant-volume.html">Section 6.4</url>).</caption>
+      <image source="figures/span-and-cube" width="100%">
+        <shortdescription>Left, a plane through the origin with two vectors and a combination of them; right, a dashed unit cube and the slanted box that a matrix makes of it</shortdescription>
         <description>
           <p>
-            A colorful nighttime cartoon of a floating island landscape, each
-            part built from something we study this quarter. At a stone
-            gateway on the lower left, a smiling guide with a backpack and a
-            walking stick extends an arm, welcoming you in. Overhead, glowing
-            dotted curves arc across the sky like points tracing out paths.
-            On a stone platform at the center, a purple space curve loops
-            around a set of three-dimensional coordinate axes, and behind it
-            stand a rainbow-colored cone, a gridded dome, and a saddle
-            surface. A golden path crosses stepping stones over a stream and
-            winds upward past a broad rainbow-colored hill ringed by contour
-            lines and capped by a flat tangent plane, where a gold arrow
-            rises from the point of tangency and blue arrows fan out across
-            the plane. The path spirals on to a glowing summit at the very
-            top of the landscape, while waterfalls spill off the island edges
-            into the night sky. Every one of these ideas is listed in
-            <xref ref="specific-goals" text="title"/>.
+            Two drawings side by side, each in three-dimensional axes. On the
+            left is a patch of a plane H through the origin, with a wine vector
+            u and a mustard vector v in it. They are stretched to a u and b v,
+            and dashed lines complete the parallelogram whose diagonal is the
+            dark vector a u plus b v. On the right is the unit cube in dashed
+            lines, and a shaded slanted box with one corner at the origin. The
+            three edges of the box at the origin are colored arrows labeled
+            R e 1, R e 2, and R e 3, the columns of the matrix R.
           </p>
         </description>
       </image>
@@ -35,7 +31,7 @@
       <dl>
         <li>
           <title>Course</title>
-          <p>MATH 13 <mdash/> Calculus and Analytic Geometry III</p>
+          <p>MATH 53 <mdash/> Linear Algebra (section 53-1)</p>
         </li>
         <li>
           <title>Instructor</title>
@@ -50,6 +46,15 @@
           <p><email>mahmadi@scu.edu</email></p>
         </li>
         <li>
+          <title>Class time</title>
+          <p>Mondays, Wednesdays, and Fridays, 9:15 <ndash/> 10:20 AM</p>
+        </li>
+        <li>
+          <title>Room</title>
+          <!-- TODO: room of MATH 53-1. -->
+          <p>To be added</p>
+        </li>
+        <li>
           <title>Lecture dates</title>
           <p>
             January 4 <ndash/> March 12, 2027. The final examination period is
@@ -58,110 +63,25 @@
         </li>
         <li>
           <title>Prerequisite</title>
-          <p>
-            MATH 12 or equivalent. A grade of C<ndash/> or higher in MATH 12 is
-            strongly recommended before taking MATH 13.
-          </p>
+          <p>MATH 13</p>
         </li>
       </dl>
     </p>
-
-    <p>
-      This syllabus applies to both sections of MATH 13 listed in
-      <xref ref="table-sections"/>. Please attend the section you are enrolled in.
-    </p>
-
-    <table xml:id="table-sections">
-      <title>Meeting times and rooms for the two sections</title>
-      <tabular halign="left" top="minor" bottom="minor">
-        <col width="22%"/>
-        <col width="18%"/>
-        <col width="30%"/>
-        <col width="30%"/>
-        <row header="yes" bottom="minor">
-          <cell>Section</cell>
-          <cell>Days</cell>
-          <cell>Time</cell>
-          <cell>Room</cell>
-        </row>
-        <row>
-          <cell>MATH 13-1</cell>
-          <cell>M W F</cell>
-          <cell>1:00 <ndash/> 2:05 PM</cell>
-          <cell>O'Connor Hall 105</cell>
-        </row>
-        <row>
-          <cell>MATH 13-2</cell>
-          <cell>M W F</cell>
-          <cell>10:30 <ndash/> 11:35 AM</cell>
-          <cell>O'Connor Hall 105</cell>
-        </row>
-      </tabular>
-    </table>
-
-  
   </introduction>
 
   <subsection xml:id="office-hours">
     <title>Office Hours</title>
 
+    <!-- TODO: office hours. The MATH 13 syllabus has a table of days, times
+         and places here. Its picture shows a calculus surface, so it was not
+         kept. -->
     <p>
-      Office hours are held in <alert>Heafey 103</alert> on Mondays,
-      Wednesdays, and Fridays from 2:15 to 3:15 PM. You do not need an
-      appointment to come to office hours; just drop in.
+      To be added.
     </p>
 
-    <figure xml:id="fig-office-hours">
-      <caption>Office hours are for questions, worked examples, and thinking
-      out loud together.</caption>
-      <image source="office-hours-discussion.png" width="80%">
-        <shortdescription>An instructor at a whiteboard explaining a surface to three students around a table</shortdescription>
-        <description>
-          <p>
-            A cartoon of an instructor standing at a whiteboard, pointing with
-            a marker at a sketch of a surface in three-dimensional coordinate
-            axes with a red arrow rising from a point on it. Three students sit
-            around a round table in front of the whiteboard, taking notes in
-            spiral notebooks, with a laptop, a mug, books, and a potted plant
-            on the table. Everyone looks engaged and is talking.
-          </p>
-        </description>
-      </image>
-    </figure>
-
-    <table xml:id="table-office-hours">
-      <title>Weekly office hours</title>
-      <tabular halign="left" top="minor" bottom="minor">
-        <col width="30%"/>
-        <col width="40%"/>
-        <col width="30%"/>
-        <row header="yes" bottom="minor">
-          <cell>Day</cell>
-          <cell>Time</cell>
-          <cell>Location</cell>
-        </row>
-        <row>
-          <cell>Monday</cell>
-          <cell>2:15 <ndash/> 3:15 PM</cell>
-          <cell>Heafey 103</cell>
-        </row>
-        <row>
-          <cell>Wednesday</cell>
-          <cell>2:15 <ndash/> 3:15 PM</cell>
-          <cell>Heafey 103</cell>
-        </row>
-        <row>
-          <cell>Friday</cell>
-          <cell>2:15 <ndash/> 3:15 PM</cell>
-          <cell>Heafey 103</cell>
-        </row>
-      </tabular>
-    </table>
-
     <p>
-      There are no office hours on Tuesdays or Thursdays. Extra appointments
-      can be requested; see
-      <xref ref="faq-questions-outside-class" text="title"/>.
+      Extra appointments can be requested, as explained in
+      <xref ref="faq-questions-outside-class"/>.
     </p>
   </subsection>
 </section>

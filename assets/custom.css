@@ -1,0 +1,125 @@
+/* ------------------------------------------------------------------ *
+ * The look of the MATH 53 notes, for the syllabus.                     *
+ * Everything down to "Syllabus only" is copied from                    *
+ * mahmadi-ops/MATH-53, assets/custom.css: same font, text width,       *
+ * title and link colors. If the notes change there, copy it again.     *
+ * The theme itself ("denver") is set in publication/publication.ptx.   *
+ * ------------------------------------------------------------------ */
+
+/* ------------------------------------------------------------------ *
+ * TeX Gyre Pagella (the Palatino flavor) for body text and headings.   *
+ * Self-hosted from the GUST e-foundry release 2.501; the matching      *
+ * MathJax-Pagella math font is selected in custom.js.                  *
+ * ------------------------------------------------------------------ */
+@font-face {
+    font-family: "TeX Gyre Pagella";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: local("TeX Gyre Pagella"), url("fonts/tex-gyre-pagella-regular.woff2") format("woff2");
+}
+@font-face {
+    font-family: "TeX Gyre Pagella";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: local("TeX Gyre Pagella Italic"), url("fonts/tex-gyre-pagella-italic.woff2") format("woff2");
+}
+@font-face {
+    font-family: "TeX Gyre Pagella";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: local("TeX Gyre Pagella Bold"), url("fonts/tex-gyre-pagella-bold.woff2") format("woff2");
+}
+@font-face {
+    font-family: "TeX Gyre Pagella";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: local("TeX Gyre Pagella Bold Italic"), url("fonts/tex-gyre-pagella-bolditalic.woff2") format("woff2");
+}
+
+/* The fallbacks are the system Palatinos: macOS/iOS, Windows, then the
+   generic serif. Monospace is left as the theme set it. */
+html:root {
+    --font-body: "TeX Gyre Pagella", Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
+    --font-headings: "TeX Gyre Pagella", Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
+    --font-print: "TeX Gyre Pagella", Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
+}
+
+/* ------------------------------------------------------------------ *
+ * Wider text column (denver's default is a 600px column inside 120px  *
+ * of padding). 680px column -> 920px content box; surrounding         *
+ * containers grow by the same 80px. Gated to viewports with room:     *
+ * below 1200px the theme's own responsive rules apply unchanged.      *
+ * ------------------------------------------------------------------ */
+@media screen and (min-width: 1200px) {
+    :root { --base-content-width: 680px; }
+    .ptx-main > .ptx-content,
+    .ptx-content-footer,
+    .ptx-navbar .ptx-navbar-contents { max-width: 920px; }
+    .ptx-page { max-width: 1560px; }
+    @media screen and (width <= 1560px) {
+        .ptx-main { max-width: 920px; margin-right: calc(100% - 1240px); }
+    }
+}
+
+/* Book, chapter, and section titles in black instead of the theme's
+   navy. */
+html:root:not(.dark-mode) {
+    --doc-title-color: black;
+    --body-title-color: black;
+}
+html:root:not(.dark-mode) .ptx-masthead .title,
+html:root:not(.dark-mode) .ptx-masthead .subtitle {
+    color: black;
+}
+
+/* Hyperlinks in olive green instead of the theme's blue. This olive is
+   dark enough to stay AA-legible (>=4.5:1) on every background the book
+   uses, including the proof grey #d9d9d9 and the solution olive
+   #DDE2CF. --knowl-link-color follows
+   --link-text-color, so cross-reference knowls come along; the table of
+   contents sets its own colors and is unaffected. */
+html:root:not(.dark-mode) {
+    --link-text-color: #4A5D23;
+    /* The theme lightens hovered in-content links, which washes out over
+       its grey pill, so darken instead. This only reaches "a.internal"
+       inside the content, which the book does not generate yet; it is
+       here so prose links match once it gains its first "url" element. */
+    --link-active-text-color: #3A4A1C;
+    /* The pill behind a hovered cross-reference was a pale blue; tint it
+       olive to match. This variable is used only for that pill, so the
+       example and proof panels painted above are unaffected. */
+    --knowl-background: #EDF0E6;
+}
+
+/* Clicked/active and hovered items in the table of contents use the
+   same dark olive as the example titles instead of the theme's blue. */
+html:root:not(.dark-mode) {
+    --tocitem-active-background: #3A4A1C;
+    --tocitem-highlight-background: #3A4A1C;
+}
+
+/* ------------------------------------------------------------------ *
+ * Syllabus only                                                        *
+ * ------------------------------------------------------------------ */
+
+/* The notes' wine for the headings of tables and the labels of the lists of
+   facts (Course, Instructor, ...), the color of their definitions. */
+html:root:not(.dark-mode) .ptx-content .tabular-box th,
+html:root:not(.dark-mode) .ptx-content dl > dt {
+    color: #5E011C;
+}
+
+/* The grade calculator is an <iframe>. PreTeXt writes a pixel size on it at
+   build time, so let it follow the column, as the notes do with theirs. */
+.interactive-iframe-container { width: 100%; }
+.interactive-iframe-container > iframe {
+    width: 100% !important;
+    max-width: 100%;
+}
+
+/* The dates in the calendar stay on one line. */
+#table-calendar td:nth-child(2) { white-space: nowrap; }

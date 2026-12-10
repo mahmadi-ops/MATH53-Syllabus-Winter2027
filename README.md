@@ -1,11 +1,11 @@
-# MATH 13 Syllabus — Winter 2027
+# MATH 53 Syllabus — Winter 2027
 
-Syllabus for MATH 13 (Winter 2027, Santa Clara University), authored in
+Syllabus for MATH 53 (Winter 2027, Santa Clara University), authored in
 [PreTeXt](https://pretextbook.org) and published automatically to GitHub Pages
 in two formats:
 
-- **Accessible website:** https://mahmadi-ops.github.io/MATH13-Syllabus-Winter2027/
-- **Printable PDF:** https://mahmadi-ops.github.io/MATH13-Syllabus-Winter2027/math13-syllabus-winter2027.pdf
+- **Accessible website:** https://mahmadi-ops.github.io/MATH53-Syllabus-Winter2027/
+- **Printable PDF:** https://mahmadi-ops.github.io/MATH53-Syllabus-Winter2027/math53-syllabus-winter2027.pdf
 
 ## How it works
 
@@ -26,27 +26,31 @@ All content lives in `source/`:
 | --- | --- |
 | `source/main.ptx` | Title, subtitle, and the order of the sections |
 | `source/frontmatter.ptx` | Author block and the abstract (with the PDF link) |
-| `source/course-info.ptx` | Course details, the two sections, office hours |
+| `source/course-info.ptx` | Course details, office hours |
 | `source/materials.ptx` | Textbook and lecture notes |
-| `source/grading.ptx` | Course components, grade calculator, and letter grades |
-| `source/assignments.ptx` | Assignments and Gradescope submission |
+| `source/grading.ptx` | Course components, topics for the exams with textbook sections, grade calculator, and letter grades |
+| `source/assignments.ptx` | Assignments, Gradescope submission, and the group mini-project |
 | `source/schedule.ptx` | Winter 2027 calendar and important dates |
-| `source/learning-objectives.ptx` | Overall goals and the 12 specific topics |
+| `source/learning-objectives.ptx` | Overall goals and the goals of each chapter |
 | `source/resources.ptx` | Mathematics Learning Center |
 | `source/policies.ptx` | Preserving the course's integrity |
+| `source/ai-policy.ptx` | AI policy |
 | `source/faq.ptx` | Frequently asked questions |
 | `source/university-policies.ptx` | University policy statements |
-| `source/review-vote.ptx` | Final exam review: topic vote (hidden for now; its include is commented out in `source/main.ptx`) |
 
 Anything still to be filled in is marked with a `TODO` comment in the
 source and shows up as "To be added" in the output.
 
-Styling and output options (theme, chunking, PDF options) are in
-`publication/publication.ptx`; build targets are in `project.ptx`.
+Styling and output options (theme, chunking, PDF margins) are in
+`publication/publication.ptx`; build targets and the PDF's fonts are in
+`project.ptx`. The font and the colors of the site are those of the MATH 53
+notes: `assets/custom.css`, `assets/custom.js` and `assets/fonts/` are copied
+from `mahmadi-ops/MATH-53`.
 
 ## Figures
 
-Illustrations live in `assets/`. PreTeXt resolves an `<image>` whose `@source`
+Illustrations live in `assets/`. The ones in `assets/figures/` come from the
+MATH 53 notes, each as an `.svg` and a `.pdf`. PreTeXt resolves an `<image>` whose `@source`
 has no file extension to the `.svg` for the website and to the `.pdf` for the
 printable version, so each figure needs **both** files. `scripts/build-figures.sh`
 renders the PDF twin of every SVG with `rsvg-convert`; the deploy workflow runs

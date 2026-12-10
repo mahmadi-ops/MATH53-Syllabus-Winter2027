@@ -6,57 +6,45 @@
     <dl>
       <li>
         <title>Title</title>
-        <p><pubtitle>Thomas' Calculus: Early Transcendentals</pubtitle></p>
+        <p><pubtitle>Linear Algebra and Its Applications</pubtitle></p>
       </li>
       <li>
         <title>Authors</title>
-        <p>Joel Hass, Christopher Heil, Przemyslaw Bogacki, and Maurice Weir</p>
+        <p>David C. Lay, Judi J. McDonald, and Steven R. Lay</p>
       </li>
       <li>
         <title>Edition</title>
-        <p>15th edition</p>
+        <p>6th edition (not the Global Edition)</p>
+      </li>
+      <li>
+        <title>ISBN</title>
+        <p>9780135851258</p>
       </li>
     </dl>
   </p>
 
   <p>
-    <alert>The textbook is optional.</alert> You are not required to purchase
-    it. In this course we will be using my lecture notes, which are posted on
+    <alert>The textbook is required.</alert> The assignment problems are taken
+    from it, so you need access to it throughout the quarter. Please make sure
+    that you have the 6th edition and not the Global Edition: the problems are
+    assigned by their numbers in this edition.
+  </p>
+
+  <p>
+    In class we will follow my lecture notes, which are posted online as the
+    <url href="https://mahmadi-ops.github.io/MATH-53/math53-linear-algebra.html">MATH 53 lecture notes</url>.
+    Each section is posted after we have covered it in class, so a link to a
+    later section may not work yet.
+    <xref ref="exam-topics"/> shows which section of the textbook goes with
+    each section of the notes.
+  </p>
+
+  <p>
+    Before class, print or download the handout for the upcoming section from
     the
-    <!-- shorttitlelowercase.html is the real front page: it is the
-         xml:id of the book element in M13-W27's source/main.ptx. -->
-    <url href="https://mahmadi-ops.github.io/M13-W27/shorttitlelowercase.html">MATH 13 course website</url>.
-  </p>
-
-  <p>
-    The lecture notes cover all of the material we discuss in class, and they
-    are the primary reference for this course. The textbook is a good
-    supplementary resource if you would like additional worked examples and
-    practice problems, but everything you need for the assignments and exams
-    will be covered in the lecture notes and in class.
-  </p>
-
-  <p>
-    The notes are posted as <term>skeletal notes</term> on the
-    <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/shorttitlelowercase.html">MATH 13 skeletal notes site</url>
-    <mdash/> see, for example, the
-    <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/worksheet-assignment-1.html">Assignment 1 page</url>. Each section contains
-    the definitions, statements of theorems, and the outline of every example
-    and proof, but the details are left blank for us to fill in together during
-    class. Print or download the skeletal notes for an upcoming topic and bring
-    them with you, and complete them in class as we work through the material.
-  </p>
-
-  <p>
-    Everything for this course is posted in the skeletal notes <mdash/> the
-    notes themselves, the assignments, the review problems for each exam, and
-    the solutions <mdash/> with one exception:
-    <alert>the completed notes are not posted there.</alert> We fill in the
-    blanks together during class, and the fully worked version lives on its own
-    site, the
-    <url href="https://mahmadi-ops.github.io/M13-W27/shorttitlelowercase.html">complete MATH 13 lecture notes</url>.
-    Each item is added to the skeletal notes as we reach it, so check back
-    regularly.
-    Solutions to an assignment are posted only after its due date has passed.
+    <url href="https://mahmadi-ops.github.io/MATH-53/handouts/math53-handouts.html">MATH 53 lecture handouts</url>
+    and bring it with you. A handout contains the definitions, the statements
+    of the theorems, and the examples, with blank space for the proofs and
+    solutions, which we fill in together during class.
   </p>
 </section>

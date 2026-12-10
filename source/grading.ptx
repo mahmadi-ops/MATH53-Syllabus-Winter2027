@@ -49,8 +49,8 @@
 
     <p>
       The final examination period is March 15 <ndash/> 19. The Registrar's
-      Office schedules the final exam; the date and time for each section, as
-      set by the Registrar, are copied in <xref ref="table-final-exam"/>.
+      Office schedules the final exam; its date and time, as set by the
+      Registrar, are copied in <xref ref="table-final-exam"/>.
     </p>
 
     <p>
@@ -68,114 +68,279 @@
     <title>Tentative List of Topics for the Exams</title>
 
     <p>
-      The lists below are <alert>tentative</alert>. They show the topics I
-      expect each midterm exam to cover, and I will confirm the exact coverage
-      in class before each exam. Every topic links to its section in the
-      skeletal notes, and each list matches the review problem set for that
-      exam: the leftover problems on those topics, collected for review.
+      The tables below list the topics of the course. Each topic links to its
+      section in the
+      <url href="https://mahmadi-ops.github.io/MATH-53/math53-linear-algebra.html">lecture notes</url>,
+      and the second column gives the matching sections of the
+      <xref ref="materials" text="custom">textbook</xref>. The two books number
+      their sections differently: Section 2.1 of the notes is not Section 2.1
+      of the textbook.
     </p>
 
     <p>
-      <em>Exam #1</em> (Friday, January 22) <mdash/> see
-      <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/worksheet-review-problems-1.html">Review Problems #1</url>:
+      The division by exam is <alert>tentative</alert>. I will confirm the exact
+      coverage in class before each exam.
     </p>
 
-    <p>
-      <ul>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/skel-chapter-hyperbolic-functions.html">Hyperbolic Functions</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-series-infinite.html">Infinite Series</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-series-taylor.html">Taylor and Maclaurin Series</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-series-taylor-convergence.html">Taylor Series and Its Convergence</url></p>
-        </li>
-      </ul>
-    </p>
+    <table xml:id="table-topics-exam-1">
+      <title>Topics for Exam #1 (Friday, January 22)</title>
+      <tabular halign="left" top="minor" bottom="minor">
+        <col width="72%"/>
+        <col width="28%"/>
+        <row header="yes" bottom="minor">
+          <cell>Section of the lecture notes</cell>
+          <cell>Textbook section</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-systems-of-linear-equations.html">1.1 Systems of Linear Equations</url></cell>
+          <cell>1.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-elementary-operations.html">1.2 Elementary Operations</url></cell>
+          <cell>1.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-augmented-matrix.html">1.3 The Augmented Matrix and Echelon Forms</url></cell>
+          <cell>1.1, 1.2</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-row-reduction.html">1.4 The Row Reduction Algorithm</url></cell>
+          <cell>1.2</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-vectors-in-rn.html">2.1 Vectors in <m>\mathbb{R}^n</m></url></cell>
+          <cell>1.3</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-vector-form.html">2.2 Vector and Matrix Forms of a Linear System</url></cell>
+          <cell>1.3, 1.4</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-homogeneous-systems.html">2.3 Homogeneous Systems</url></cell>
+          <cell>1.5</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-span.html">2.4 Span of a Set of Vectors</url></cell>
+          <cell>1.3, 1.4</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-linear-independence.html">2.5 Linear Independence</url></cell>
+          <cell>1.7</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-transformations.html">3.1 Transformations and Linear Transformations</url></cell>
+          <cell>1.8</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-injections-surjections.html">3.2 One-to-One and Onto Transformations</url></cell>
+          <cell>1.9</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-special-transformations.html">3.3 Special Transformations of <m>\mathbb{R}^2</m></url></cell>
+          <cell>1.9</cell>
+        </row>
+      </tabular>
+    </table>
 
-    <p>
-      <em>Exam #2</em> (Friday, February 12) <mdash/> see
-      <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/worksheet-review-problems-2.html">Review Problems #2</url>:
-    </p>
+    <table xml:id="table-topics-exam-2">
+      <title>Topics for Exam #2 (Friday, February 12)</title>
+      <tabular halign="left" top="minor" bottom="minor">
+        <col width="72%"/>
+        <col width="28%"/>
+        <row header="yes" bottom="minor">
+          <cell>Section of the lecture notes</cell>
+          <cell>Textbook section</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-matrix-operations.html">4.1 Matrix Operations</url></cell>
+          <cell>2.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-matrix-multiplication.html">4.2 Matrix Multiplication</url></cell>
+          <cell>2.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-transpose.html">4.3 Matrix Transposition</url></cell>
+          <cell>2.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-inverse.html">4.4 The Inverse of a Matrix</url></cell>
+          <cell>2.2, 2.3</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-elementary-matrices.html">4.5 Elementary Matrices</url></cell>
+          <cell>2.2</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-invertible-matrix-theorem.html">4.6 The Invertible Matrix Theorem</url></cell>
+          <cell>2.3</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-subspaces.html">5.1 Subspaces</url></cell>
+          <cell>2.8</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-basis-dimension.html">5.2 Basis and Dimension</url></cell>
+          <cell>2.8, 2.9</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-column-null-space.html">5.3 Column Space, Null Space, and Rank</url></cell>
+          <cell>2.8, 2.9</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-cofactor-expansion.html">6.1 Cofactor Expansion</url></cell>
+          <cell>3.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-determinants-row-operations.html">6.2 Determinants and Row Operations</url></cell>
+          <cell>3.2</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-determinants-inverses-products.html">6.3 Determinants of Inverses, Products, and Transposes</url></cell>
+          <cell>3.2</cell>
+        </row>
+      </tabular>
+    </table>
 
-    <p>
-      <ul>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-geom-3d-coordinates.html">Three-Dimensional Coordinate Systems</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-geom-vectors.html">Vectors</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-geom-dot-product.html">The Dot Product</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-geom-cross-product.html">The Cross Product</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-geom-parametrization.html">Parametrization of Plane Curves</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-geom-lines-planes.html">Lines and Planes in Space</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-geom-conics.html">Conic Sections</url></p>
-        </li>
-      </ul>
-    </p>
-
-    <p>
-      <em>Exam #3</em> (Friday, March 5) <mdash/> see
-      <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/worksheet-review-problems-3.html">Review Problems #3</url>:
-    </p>
-
-    <p>
-      <ul>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-geom-quadric-surfaces.html">Quadric Surfaces</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-fmv-functions.html">Functions of Several Variables</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-fmv-limits.html">Limits and Continuity in Higher Dimensions</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-fmv-partial-derivatives.html">Partial Derivatives</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-fmv-chain-rule.html">The Chain Rule</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-fmv-directional-derivatives.html">Directional Derivatives and Gradient Vectors</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-fmv-tangent-planes.html">Tangent Planes and Differentials</url></p>
-        </li>
-      </ul>
-    </p>
+    <table xml:id="table-topics-exam-3">
+      <title>Topics for Exam #3 (Friday, March 5)</title>
+      <tabular halign="left" top="minor" bottom="minor">
+        <col width="72%"/>
+        <col width="28%"/>
+        <row header="yes" bottom="minor">
+          <cell>Section of the lecture notes</cell>
+          <cell>Textbook section</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-vector-spaces.html">7.1 Vector Spaces</url></cell>
+          <cell>4.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-subspaces-of-vector-spaces.html">7.2 Subspaces and Bases in a Vector Space</url></cell>
+          <cell>4.1, 4.3</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-isomorphisms.html">7.3 Linear Transformations and Isomorphisms</url></cell>
+          <cell>4.2, 4.4</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-coordinates.html">7.4 Coordinates and Change of Basis</url></cell>
+          <cell>4.4, 4.6</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-matrix-of-transformation.html">7.5 The Matrix of a Linear Transformation</url></cell>
+          <cell>5.4</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-eigenvalues.html">8.1 Eigenvalues and Eigenvectors</url></cell>
+          <cell>5.1, 5.2</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-diagonalization.html">8.2 Multiplicity, Eigenspaces, and Diagonalization</url></cell>
+          <cell>5.1, 5.2, 5.3</cell>
+        </row>
+      </tabular>
+    </table>
 
     <p>
       <alert>The final exam is cumulative.</alert> Every topic listed above is
-      fair game on it, together with the two remaining topics we cover after
-      Exam #3, whose leftover problems are collected in
-      <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/worksheet-review-problems-4.html">Review Problems #4</url>:
+      fair game on it, together with the topics we cover after Exam #3:
     </p>
 
+    <table xml:id="table-topics-after">
+      <title>Topics after Exam #3, for the final exam</title>
+      <tabular halign="left" top="minor" bottom="minor">
+        <col width="72%"/>
+        <col width="28%"/>
+        <row header="yes" bottom="minor">
+          <cell>Section of the lecture notes</cell>
+          <cell>Textbook section</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-dot-product-rn.html">10.1 The Dot Product in <m>\mathbb{R}^n</m></url></cell>
+          <cell>6.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-orthogonal-complements.html">10.2 Orthogonal Complements and the Matrix Transpose</url></cell>
+          <cell>6.1</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-orthogonal-bases-projections.html">10.3 Orthogonal Bases and Projections</url></cell>
+          <cell>6.2, 6.3</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-gram-schmidt.html">10.4 Finding Orthogonal Bases</url></cell>
+          <cell>6.4</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-least-squares.html">10.5 Orthogonal Least Squares</url></cell>
+          <cell>6.5, 6.6</cell>
+        </row>
+      </tabular>
+    </table>
+
     <p>
-      <ul>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-fmv-extreme-values.html">Extreme Values and Saddle Points</url></p>
-        </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/sec-skel-fmv-lagrange.html">Lagrange Multipliers</url></p>
-        </li>
-      </ul>
+      We will study one application before each midterm exam and one after
+      Exam #3, chosen from <xref ref="table-topics-applications"/>. The other
+      applications are optional reading. A dash means that the textbook has no
+      section on that application.
     </p>
+
+    <table xml:id="table-topics-applications">
+      <title>Applications</title>
+      <tabular halign="left" top="minor" bottom="minor">
+        <col width="72%"/>
+        <col width="28%"/>
+        <row header="yes" bottom="minor">
+          <cell>Section of the lecture notes</cell>
+          <cell>Textbook section</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-polynomial-interpolation.html">1.5 A First Application: Polynomial Interpolation</url></cell>
+          <cell><mdash/></cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-further-applications.html">1.6 Further Applications: Heat, Levers, Triangles, and Magic Squares</url></cell>
+          <cell><mdash/></cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-images-as-matrices.html">4.7 Digital Images as Matrices</url></cell>
+          <cell><mdash/></cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-determinant-volume.html">6.4 An Application: The Determinant as Volume</url></cell>
+          <cell>3.3</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-superposition.html">7.6 A Plane of Cats: Linear Combinations of Images</url></cell>
+          <cell><mdash/></cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-recognition.html">7.7 Finding the Cat: A First Look at Image Recognition</url></cell>
+          <cell><mdash/></cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-markov-chains.html">9.1 Markov Chains and Steady States</url></cell>
+          <cell>5.9</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-more-markov.html">9.2 Long-Run Behaviour: Two More Examples</url></cell>
+          <cell>5.9</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-epidemic-sage.html">9.3 Epidemic Dynamics</url></cell>
+          <cell>5.9</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-pagerank.html">9.4 The PageRank Algorithm: The 25 Billion Dollar Eigenvector</url></cell>
+          <cell>10.2 (online)</cell>
+        </row>
+        <row>
+          <cell><url href="https://mahmadi-ops.github.io/MATH-53/sec-coupled-oscillators.html">9.5 Coupled Oscillators and Normal Modes</url></cell>
+          <cell>5.7</cell>
+        </row>
+      </tabular>
+    </table>
   </subsection>
 
   <subsection xml:id="grade-calculator">
@@ -185,7 +350,8 @@
       Your course total is the sum of your scores on the five components in
       <xref ref="table-components"/>, out of <m>100</m> points:
       <md>
-        \text{Total} = \text{Exam 1} + \text{Exam 2} + \text{Exam 3} + \text{Final Exam} + \text{Assignments}.
+        <mrow>\text{Total} \amp = \text{Exam 1} + \text{Exam 2} + \text{Exam 3}</mrow>
+        <mrow>\amp \quad {} + \text{Final Exam} + \text{Assignments}.</mrow>
       </md>
       The three midterms are worth <m>20</m> points each, the final exam
       <m>30</m> points, and the assignments <m>10</m> points. Your total

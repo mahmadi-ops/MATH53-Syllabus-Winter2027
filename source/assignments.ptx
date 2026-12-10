@@ -32,26 +32,11 @@
         </li>
         <li>
           <p>
-            <em>Where to find the problems:</em> each assignment is its own
-            worksheet in the
-            <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/shorttitlelowercase.html">skeletal notes</url> <mdash/>
-            see, for example,
-            <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/worksheet-assignment-1.html">Assignment 1</url>. An
-            assignment is posted once we have covered the topics it draws on,
-            so check the skeletal notes regularly. Each assignment page also
-            carries the AI tutor described in <xref ref="ai-tutor"/>.
-          </p>
-        </li>
-        <li>
-          <p>
-            <em>Where and when to find the solutions:</em> the solutions to an
-            assignment are added to that same worksheet page in the skeletal
-            notes, and they go up
-            <alert>only after the assignment's due date has passed</alert>. The
-            review problem sets, such as
-            <url href="https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/worksheet-review-problems-1.html">Review Problems #1</url>,
-            are different: they are not collected, so their solutions are there
-            from the start.
+            <em>Where to find the problems:</em> the problems are assigned from
+            the textbook (see <xref ref="materials" text="title"/>). The list
+            of problems for each assignment is posted in
+            <alert>Gradescope</alert> once we have covered the topics it draws
+            on.
           </p>
         </li>
         <li>
@@ -98,7 +83,8 @@
         <description>
           <p>
             A three-step cartoon. On the left, a stack of handwritten pages
-            covered in sketches of axes, surfaces, and integrals. An arrow
+            covered in linear algebra: vectors, a plane, a matrix being row
+            reduced, a sheared letter F, and a characteristic equation. An arrow
             points to the middle, where a phone scans one of the pages, a bright
             line sweeping down the screen. A second arrow points to the right,
             where the scanned pages have become a tidy stack of PDF pages, each
@@ -114,9 +100,9 @@
       <ul>
         <li>
           <p>
-            Assignments will <alert>not</alert> be submitted in Camino or
-            Edfinity. You will submit each assignment in
-            <alert>Gradescope</alert> as a single PDF file. You can access
+            Assignments will <alert>not</alert> be submitted in Camino. You
+            will submit each assignment in <alert>Gradescope</alert> as a
+            single PDF file. You can access
             Gradescope through the link in our Camino course.
           </p>
         </li>
@@ -144,6 +130,68 @@
             Make sure that your scan is legible and that the pages are in order
             before you submit. It is your responsibility to check that your
             submission was uploaded correctly before the deadline.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </subsection>
+
+  <subsection xml:id="mini-project">
+    <title>Group Mini-Project</title>
+
+    <figure xml:id="fig-karate-club">
+      <caption>The 34 members of a karate club, joined when they are friends. The
+      club broke in two; can a matrix predict how? From the mini-project
+      <url href="https://mahmadi-ops.github.io/MATH-53/projects/proj-counting-walks.html">Counting Walks in a Social Network</url>.</caption>
+      <image source="figures/karate-club" width="80%">
+        <shortdescription>A network of 34 numbered circles joined by lines, in two loose clusters around members 1 and 34</shortdescription>
+        <description>
+          <p>
+            A network of 34 numbered circles. A line joins two circles when the
+            two members are friends. Most lines lead to member 1, on the left,
+            or to members 33 and 34, on the right, so the network looks like two
+            loose clusters with some lines between them. Members 1 and 34 are
+            shaded.
+          </p>
+        </description>
+      </image>
+    </figure>
+
+    <p>
+      <ul>
+        <li>
+          <p>
+            You will work on one project in a <alert>group of five</alert>.
+            There are six to choose from; see the
+            <url href="https://mahmadi-ops.github.io/MATH-53/projects/math53-projects.html">MATH 53 mini-projects</url>.
+          </p>
+        </li>
+        <li>
+          <p>
+            A project takes about one hour per student. You start together,
+            each member leads one part, and you finish together.
+          </p>
+        </li>
+        <li>
+          <p>
+            The project is due on <alert>Friday, March 12</alert>, the last day
+            of classes.
+          </p>
+        </li>
+        <li>
+          <p>
+            One member uploads the group's work to Gradescope as a single PDF
+            file and adds the other members to the submission. The whole group
+            gets one mark.
+          </p>
+        </li>
+        <li>
+          <!-- TODO: how to sign up, and what the mini-project is worth. If it
+               counts, change table-components, grade-calculator and
+               assets/grade-calculator.html as well. -->
+          <p>
+            How to sign up, and how the project counts toward your grade: to be
+            added.
           </p>
         </li>
       </ul>

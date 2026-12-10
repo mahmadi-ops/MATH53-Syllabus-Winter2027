@@ -3,11 +3,11 @@
 
   <docinfo>
     <directories external="../assets"/>
-    <document-id>ahmadi-math13-winter2027</document-id>
+    <document-id>ahmadi-math53-winter2027</document-id>
   </docinfo>
 
-  <article xml:id="math13-syllabus">
-    <title>MATH 13</title>
+  <article xml:id="math53-syllabus">
+    <title>MATH 53</title>
     <subtitle>Winter Quarter 2027 <ndash/> Santa Clara University</subtitle>
 
     <xi:include href="./frontmatter.ptx" />
@@ -23,9 +23,6 @@
     <xi:include href="./ai-policy.ptx" />
     <xi:include href="./faq.ptx" />
     <xi:include href="./university-policies.ptx" />
-    <!-- The final exam review topic vote is hidden for Winter 2027 at the
-         instructor's request. To show it again, uncomment the include. -->
-    <!-- <xi:include href="./review-vote.ptx" /> -->
   </article>
 
 </pretext>

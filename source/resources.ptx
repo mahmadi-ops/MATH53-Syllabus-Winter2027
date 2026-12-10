@@ -13,16 +13,15 @@
   <figure xml:id="fig-mlc">
     <caption>Tutoring at the MLC, one-to-one or in a small study group.</caption>
     <image source="mlc-tutoring.png" width="80%">
-      <shortdescription>A tutor at a whiteboard explaining a surface and its contour lines to three students</shortdescription>
+      <shortdescription>A tutor at a whiteboard explaining the span of two vectors to three students</shortdescription>
       <description>
         <p>
           A cartoon of a tutor standing at a whiteboard, gesturing toward a
-          sketch of a hill-shaped surface in three-dimensional axes. A gold
-          arrow rises from the high point of the surface, and the contour lines
-          of the hill are drawn in the plane below it. Three students sit around
-          a round table taking notes, one of them sketching the same contour
-          lines in a notebook, with a laptop, books, and a coffee cup on the
-          table.
+          figure from the lecture notes: a plane H through the origin with two
+          vectors u and v in it, and the combination a u plus b v. Below it is
+          written that H is the span of u and v. Three students sit around a
+          round table taking notes, with sketches of vectors and of a plane on
+          their papers, a laptop, books, and a coffee cup.
         </p>
       </description>
     </image>

@@ -12,8 +12,8 @@
     <title>Winter 2027 week-by-week calendar</title>
     <tabular halign="left" top="minor" bottom="minor">
       <col width="12%"/>
-      <col width="24%"/>
-      <col width="64%"/>
+      <col width="27%"/>
+      <col width="61%"/>
       <row header="yes" bottom="minor">
         <cell>Week</cell>
         <cell>Dates</cell>
@@ -21,17 +21,17 @@
       </row>
       <row>
         <cell>1</cell>
-        <cell>Jan 4 <ndash/> 8</cell>
+        <cell>Jan<nbsp/>4<nbsp/><ndash/><nbsp/>8</cell>
         <cell>Monday, Jan 4 <mdash/> classes begin</cell>
       </row>
       <row>
         <cell>2</cell>
-        <cell>Jan 11 <ndash/> 15</cell>
+        <cell>Jan<nbsp/>11<nbsp/><ndash/><nbsp/>15</cell>
         <cell></cell>
       </row>
       <row>
         <cell>3</cell>
-        <cell>Jan 18 <ndash/> 22</cell>
+        <cell>Jan<nbsp/>18<nbsp/><ndash/><nbsp/>22</cell>
         <cell>
           <line>Monday, Jan 18 <mdash/> Martin Luther King Jr. Day; academic holiday, no class</line>
           <line>Friday, Jan 22 <mdash/> <alert>Exam #1</alert></line>
@@ -39,42 +39,42 @@
       </row>
       <row>
         <cell>4</cell>
-        <cell>Jan 25 <ndash/> 29</cell>
+        <cell>Jan<nbsp/>25<nbsp/><ndash/><nbsp/>29</cell>
         <cell></cell>
       </row>
       <row>
         <cell>5</cell>
-        <cell>Feb 1 <ndash/> 5</cell>
+        <cell>Feb<nbsp/>1<nbsp/><ndash/><nbsp/>5</cell>
         <cell>Monday, Feb 1 <mdash/> last day to drop classes without a W, by 5 PM</cell>
       </row>
       <row>
         <cell>6</cell>
-        <cell>Feb 8 <ndash/> 12</cell>
+        <cell>Feb<nbsp/>8<nbsp/><ndash/><nbsp/>12</cell>
         <cell>Friday, Feb 12 <mdash/> <alert>Exam #2</alert></cell>
       </row>
       <row>
         <cell>7</cell>
-        <cell>Feb 15 <ndash/> 19</cell>
+        <cell>Feb<nbsp/>15<nbsp/><ndash/><nbsp/>19</cell>
         <cell>Monday, Feb 15 <mdash/> Presidents' Day; academic holiday, no class</cell>
       </row>
       <row>
         <cell>8</cell>
-        <cell>Feb 22 <ndash/> 26</cell>
+        <cell>Feb<nbsp/>22<nbsp/><ndash/><nbsp/>26</cell>
         <cell>Monday, Feb 22 <mdash/> last day to drop classes with a W, by 5 PM</cell>
       </row>
       <row>
         <cell>9</cell>
-        <cell>Mar 1 <ndash/> 5</cell>
+        <cell>Mar<nbsp/>1<nbsp/><ndash/><nbsp/>5</cell>
         <cell>Friday, Mar 5 <mdash/> <alert>Exam #3</alert></cell>
       </row>
       <row>
         <cell>10</cell>
-        <cell>Mar 8 <ndash/> 12</cell>
-        <cell>Friday, Mar 12 <mdash/> classes end</cell>
+        <cell>Mar<nbsp/>8<nbsp/><ndash/><nbsp/>12</cell>
+        <cell>Friday, Mar 12 <mdash/> classes end; group mini-project due</cell>
       </row>
       <row>
         <cell>Finals</cell>
-        <cell>Mar 15 <ndash/> 19</cell>
+        <cell>Mar<nbsp/>15<nbsp/><ndash/><nbsp/>19</cell>
         <cell><alert>Final Exam</alert> <mdash/> scheduled by the Registrar's Office; see <xref ref="table-final-exam"/></cell>
       </row>
     </tabular>
@@ -84,8 +84,8 @@
     <alert>The date and time of the final exam are set by the Office of the
     Registrar, not by me.</alert> The University assigns every final exam
     slot from the class meeting time, and I have no say in it and cannot
-    change it. <xref ref="table-final-exam"/> simply copies the entries for
-    our two sections from the Registrar's
+    change it. <xref ref="table-final-exam"/> simply copies the entry for
+    our section from the Registrar's
     <url href="https://www.scu.edu/registrar/undergraduate-final-exams-schedule/">Undergraduate Final Exams Schedule</url>.
     Please check the date, time, and room in your Workday course schedule:
     the Registrar's schedule takes precedence over this copy, and rooms can
@@ -104,23 +104,17 @@
         <cell>Final exam</cell>
       </row>
       <row>
-        <cell>MATH 13-1</cell>
-        <cell>M W F, 1:00 PM</cell>
-        <cell>Friday, March 19, 1:30 <ndash/> 4:30 PM</cell>
-      </row>
-      <row>
-        <cell>MATH 13-2</cell>
-        <cell>M W F, 10:30 AM</cell>
-        <cell>Monday, March 15, 9:10 AM <ndash/> 12:10 PM</cell>
+        <cell>MATH 53-1</cell>
+        <cell>M W F, 9:15 AM</cell>
+        <cell>Friday, March 19, 9:10 AM <ndash/> 12:10 PM</cell>
       </row>
     </tabular>
   </table>
 
   <p>
     <alert>Our final exam is two hours long</alert>, starting at the beginning
-    of the Registrar's three-hour slot: 1:30 <ndash/> 3:30 PM for MATH 13-1
-    and 9:10 <ndash/> 11:10 AM for MATH 13-2. Please arrive a few minutes
-    early.
+    of the Registrar's three-hour slot: 9:10 <ndash/> 11:10 AM. Please arrive a
+    few minutes early.
   </p>
 
   <p>

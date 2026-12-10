@@ -39,7 +39,7 @@ jobs:
         run: |
           mkdir -p site
           cp -r output/web/. site/
-          cp output/print/math13-syllabus-winter2027.pdf site/
+          cp output/print/math53-syllabus-winter2027.pdf site/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

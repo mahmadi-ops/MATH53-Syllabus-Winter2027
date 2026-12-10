@@ -66,14 +66,13 @@
     <!-- @link-highlight is "none" (the default) or "underline".         -->
     <!-- @latex-style selects one of a few provided styles: AIM, chaos,  -->
     <!--   CLP, dyslexic-font, guide, texstyle.                          -->
-    <!--
-      <latex print="no" sides="one" pageref="no" font-size="10"
-             draft="no" link-highlight="none">
-        <page right-alignment="flush" bottom-alignment="ragged">
-          <geometry></geometry>
-        </page>
-      </latex>
-    -->
+    <!-- Narrower margins than the default, and 11 point type, so that the       -->
+    <!-- tables fit. -->
+    <latex font-size="11">
+      <page>
+        <geometry>total={6.6in,9.5in}</geometry>
+      </page>
+    </latex>
 
     <!-- Options for html output.  The theme controls the look of the     -->
     <!-- pages; default-modern is the default, and tacoma, greeley,       -->
@@ -81,7 +80,9 @@
     <!-- color attributes.  See                                           -->
     <!-- https://pretextbook.org/doc/guide/html/publication-file-online.html#online-style-options -->
     <html>
-      <css theme="default-modern"/>
-      <baseurl href="https://mahmadi-ops.github.io/MATH13-Syllabus-Winter2027/"/>
+      <!-- The theme of the MATH 53 notes; assets/custom.css adds their font  -->
+      <!-- and colors. -->
+      <css theme="denver"/>
+      <baseurl href="https://mahmadi-ops.github.io/MATH53-Syllabus-Winter2027/"/>
     </html>
 </publication>
