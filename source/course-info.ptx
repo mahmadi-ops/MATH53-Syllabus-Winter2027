@@ -4,7 +4,7 @@
 
   <introduction>
     <figure xml:id="fig-topics">
-      <caption>Both paths lead from the gate to the fountain. Which walk is longer? How does the sum of the two brick-path displacement vectors compare with the displacement along the gold path?</caption>
+      <caption>Welcome to MATH 53.</caption>
       <image source="math53-course-tour.jpg" width="92%">
         <shortdescription>MATH 53, Linear Algebra. A gold diagonal and a brick path along two orchard edges connect the same gate and fountain.</shortdescription>
         <description>
