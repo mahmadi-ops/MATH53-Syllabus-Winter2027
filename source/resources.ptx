@@ -11,18 +11,11 @@
   </p>
 
   <figure xml:id="fig-mlc">
-    <caption>Tutoring at the MLC, one-to-one or in a small study group.</caption>
-    <image source="mlc-tutoring.png" width="80%">
-      <shortdescription>A tutor at a whiteboard explaining the span of two vectors to three students</shortdescription>
+    <caption>A grayscale image is a matrix. At the Mathematics Learning Center, a tutor and two students explore that idea one pixel at a time.</caption>
+    <image source="math53-mlc-tutoring.png" width="80%">
+      <shortdescription>A tutor and two students compare two pixelated cat silhouettes built from different-sized grid squares.</shortdescription>
       <description>
-        <p>
-          A cartoon of a tutor standing at a whiteboard, gesturing toward a
-          figure from the lecture notes: a plane H through the origin with two
-          vectors u and v in it, and the combination a u plus b v. Below it is
-          written that H is the span of u and v. Three students sit around a
-          round table taking notes, with sketches of vectors and of a plane on
-          their papers, a laptop, books, and a coffee cup.
-        </p>
+        <p>Three people lean over a table. On a large grid, dark squares form a sitting cat with pointed ears and a curled tail. A notebook beside it shows the same shape on a coarser grid. One student holds a square tile over the picture. Each position in the grid records the brightness of a pixel.</p>
       </description>
     </image>
   </figure>

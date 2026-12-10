@@ -49,8 +49,8 @@ from `mahmadi-ops/MATH-53`.
 
 ## Figures
 
-Illustrations live in `assets/`. The ones in `assets/figures/` come from the
-MATH 53 notes, each as an `.svg` and a `.pdf`. PreTeXt resolves an `<image>` whose `@source`
+Illustrations live in `assets/`. The five `math53-*` pictures were supplied by
+the instructor, with their captions and descriptions. PreTeXt resolves an `<image>` whose `@source`
 has no file extension to the `.svg` for the website and to the `.pdf` for the
 printable version, so each figure needs **both** files. `scripts/build-figures.sh`
 renders the PDF twin of every SVG with `rsvg-convert`; the deploy workflow runs

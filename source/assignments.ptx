@@ -76,22 +76,11 @@
     <title>Submitting Your Assignments in Gradescope</title>
 
     <figure xml:id="fig-gradescope">
-      <caption>Write your solutions by hand, scan them into a single PDF, then
-      assign pages to questions in Gradescope.</caption>
-      <image source="gradescope-submission.png" width="88%">
-        <shortdescription>Handwritten pages are scanned with a phone into a single PDF, then submitted</shortdescription>
+      <caption>Scan your handwritten solutions into one PDF, upload it to Gradescope, and assign the relevant pages to each question.</caption>
+      <image source="math53-gradescope.png" width="88%">
+        <shortdescription>Write your solutions, scan one PDF, and assign each question its corresponding pages in Gradescope.</shortdescription>
         <description>
-          <p>
-            A three-step cartoon. On the left, a stack of handwritten pages
-            covered in linear algebra: vectors, a plane, a matrix being row
-            reduced, a sheared letter F, and a characteristic equation. An arrow
-            points to the middle, where a phone scans one of the pages, a bright
-            line sweeping down the screen. A second arrow points to the right,
-            where the scanned pages have become a tidy stack of PDF pages, each
-            one tagged with a colored marker showing that it has been assigned
-            to a question. A student gives a thumbs up beside a large green
-            check mark.
-          </p>
+          <p>Three stages read from left to right. A pencil rests on handwritten solutions showing vectors and a matrix. A phone viewfinder frames the work for scanning into one PDF. In the submission preview, separate tabs marked Q1 and Q2 show pages assigned to their questions. A check mark indicates completion.</p>
         </description>
       </image>
     </figure>
@@ -138,24 +127,6 @@
 
   <subsection xml:id="mini-project">
     <title>Group Mini-Project</title>
-
-    <figure xml:id="fig-karate-club">
-      <caption>The 34 members of a karate club, joined when they are friends. The
-      club broke in two; can a matrix predict how? From the mini-project
-      <url href="https://mahmadi-ops.github.io/MATH-53/projects/proj-counting-walks.html">Counting Walks in a Social Network</url>.</caption>
-      <image source="figures/karate-club" width="80%">
-        <shortdescription>A network of 34 numbered circles joined by lines, in two loose clusters around members 1 and 34</shortdescription>
-        <description>
-          <p>
-            A network of 34 numbered circles. A line joins two circles when the
-            two members are friends. Most lines lead to member 1, on the left,
-            or to members 33 and 34, on the right, so the network looks like two
-            loose clusters with some lines between them. Members 1 and 34 are
-            shaded.
-          </p>
-        </description>
-      </image>
-    </figure>
 
     <p>
       <ul>

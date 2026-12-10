@@ -50,40 +50,6 @@
       <xref ref="exam-topics"/>.
     </p>
 
-    <figure xml:id="fig-four-ideas">
-      <caption>Four ideas of the course, with figures from the lecture notes.</caption>
-      <sbsgroup widths="46% 46%" margins="0%" valign="bottom">
-        <sidebyside>
-          <figure xml:id="fig-idea-planes">
-            <caption>Three equations in three unknowns are three planes. Here they share one point, the only solution (<url href="https://mahmadi-ops.github.io/MATH-53/sec-row-reduction.html">Section 1.4</url>).</caption>
-            <image source="figures/three-planes">
-              <shortdescription>Three translucent planes in space that meet in exactly one point, (5/3, -4/3, -2/3)</shortdescription>
-            </image>
-          </figure>
-          <figure xml:id="fig-idea-shears">
-            <caption>A rotation made of three shears (<url href="https://mahmadi-ops.github.io/MATH-53/sec-elementary-matrices.html">Section 4.5</url>).</caption>
-            <image source="figures/three-shears">
-              <shortdescription>A square picture of the letter F, then the same picture sheared horizontally, then vertically, then horizontally again, which makes it the first picture rotated</shortdescription>
-            </image>
-          </figure>
-        </sidebyside>
-        <sidebyside>
-          <figure xml:id="fig-idea-eigenvector">
-            <caption>A matrix stretches one vector without turning it, which makes that vector an eigenvector; it turns the other one (<url href="https://mahmadi-ops.github.io/MATH-53/sec-eigenvalues.html">Section 8.1</url>).</caption>
-            <image source="figures/eigenvector">
-              <shortdescription>Vectors v and w and their images: A v is twice v and lies on the same dashed line, while A w points in another direction than w</shortdescription>
-            </image>
-          </figure>
-          <figure xml:id="fig-idea-projection">
-            <caption>The point of a plane that is closest to a given vector is the orthogonal projection of the vector (<url href="https://mahmadi-ops.github.io/MATH-53/sec-orthogonal-bases-projections.html">Section 10.3</url>).</caption>
-            <image source="figures/projection">
-              <shortdescription>A vector b above a plane W, its projection inside the plane, and a dashed vector from the projection up to b that meets the plane at a right angle</shortdescription>
-            </image>
-          </figure>
-        </sidebyside>
-      </sbsgroup>
-    </figure>
-
     <p><em>Chapters 1 to 3: linear systems, vectors, and linear transformations</em></p>
     <p>
       <ul>

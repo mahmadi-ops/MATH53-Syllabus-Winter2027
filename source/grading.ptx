@@ -398,19 +398,11 @@
     <title>Letter Grades</title>
 
     <figure xml:id="fig-grading">
-      <caption>Your course grade comes from three exams, the final exam, and
-      ten written assignments.</caption>
-      <image source="grading.png" width="84%">
-        <shortdescription>An instructor at a desk grading papers, holding up one marked with a circled A</shortdescription>
+      <caption>I’d love to see everyone earn an A.</caption>
+      <image source="math53-letter-grades.png" width="84%">
+        <shortdescription>The smiling instructor holds up a graded paper with a circled A.</shortdescription>
         <description>
-          <p>
-            A cartoon of an instructor sitting at a desk, smiling and holding
-            up a graded paper with a large letter A circled in red. A tall
-            stack of assignments with colored sticky-note tabs sits on the left
-            of the desk, and two more papers marked with a circled A lie in
-            front of him. He has a red pen in his other hand, and there is a
-            mug of pens, a stack of books, and a potted plant on the desk.
-          </p>
+          <p>The instructor sits at a desk with a stack of assignments and a grading pen. He holds up a page marked with a large, wine-colored circled A above a small grid sketch.</p>
         </description>
       </image>
     </figure>

@@ -14,8 +14,35 @@
     function withPagella(config) {
         if (config && typeof config === "object") {
             config.output = Object.assign({}, config.output, { font: "mathjax-pagella" });
+            closeVectorGap(config);
         }
         return config;
+    }
+
+    // Since version 4.1 of the Pagella formula font, the arrow of \vec is measured in
+    // a way that leaves a gap in front of the letter under it. Once MathJax is ready,
+    // give the arrow the measure it had before: it stays where it is over the letter,
+    // and the gap closes.
+    function closeVectorGap(config) {
+        var startup = config.startup = Object.assign({}, config.startup);
+        var ready = startup.ready;
+        startup.ready = function () {
+            if (ready) {
+                ready.apply(this, arguments);
+            } else {
+                window.MathJax.startup.defaultReady();
+            }
+            try {
+                var arrow = window.MathJax.startup.document.outputJax.font.getChar("normal", 0x20D7);
+                var options = arrow && arrow[3];
+                if (options && options.sk && options.dx && !arrow[2]) {
+                    options.dx -= options.sk;
+                    options.sk = 0;
+                }
+            } catch (error) {
+                // Leave the font as it is.
+            }
+        };
     }
 
     if (window.MathJax) {

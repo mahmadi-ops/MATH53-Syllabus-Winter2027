@@ -45,9 +45,10 @@ are released section by section, links to later sections answer 404 until then;
 
 Same theme (denver), font (TeX Gyre Pagella) and colors (olive #4A5D23, wine
 #5E011C, mustard #876801) as the notes. `assets/custom.css` says which part is
-copied from the notes. The pictures show linear algebra only; the ones in
-`assets/figures/` are figures of the notes. The instructor does not want the
-cat pictures of the notes here.
+copied from the notes. The pictures are the five
+`assets/math53-*` illustrations that the instructor supplied (Dec 10, 2026),
+with his captions and descriptions, and the textbook cover from his Spring 2026
+syllabus. He wants only these: do not add other figures.
 
 Validate any edit with `xmllint --noout source/<file>.ptx` before
 committing; publishing happens when the change reaches `main`.

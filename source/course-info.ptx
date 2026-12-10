@@ -3,26 +3,12 @@
   <title>General Course Information</title>
 
   <introduction>
-    <figure xml:id="fig-span-and-cube">
-      <caption>Two pictures from the lecture notes. Left: the combinations of
-      two vectors fill a plane (<url href="https://mahmadi-ops.github.io/MATH-53/sec-subspaces.html">Section 5.1</url>).
-      Right: a matrix turns the unit cube, drawn dashed, into a slanted box
-      (<url href="https://mahmadi-ops.github.io/MATH-53/sec-gram-schmidt.html">Section 10.4</url>), and the
-      determinant of the matrix gives the volume of the box
-      (<url href="https://mahmadi-ops.github.io/MATH-53/sec-determinant-volume.html">Section 6.4</url>).</caption>
-      <image source="figures/span-and-cube" width="100%">
-        <shortdescription>Left, a plane through the origin with two vectors and a combination of them; right, a dashed unit cube and the slanted box that a matrix makes of it</shortdescription>
+    <figure xml:id="fig-topics">
+      <caption>Both paths lead from the gate to the fountain. Which walk is longer? How does the sum of the two brick-path displacement vectors compare with the displacement along the gold path?</caption>
+      <image source="math53-course-tour.jpg" width="92%">
+        <shortdescription>MATH 53, Linear Algebra. A gold diagonal and a brick path along two orchard edges connect the same gate and fountain.</shortdescription>
         <description>
-          <p>
-            Two drawings side by side, each in three-dimensional axes. On the
-            left is a patch of a plane H through the origin, with a wine vector
-            u and a mustard vector v in it. They are stretched to a u and b v,
-            and dashed lines complete the parallelogram whose diagonal is the
-            dark vector a u plus b v. On the right is the unit cube in dashed
-            lines, and a shaded slanted box with one corner at the origin. The
-            three edges of the box at the origin are colored arrows labeled
-            R e 1, R e 2, and R e 3, the columns of the matrix R.
-          </p>
+          <p>A guide welcomes students at a garden gate. A gold path crosses the orchard directly to a stone fountain. A brick path follows two adjoining edges of the orchard, turns once, and reaches the same fountain. Placing the two brick-path displacements head to tail gives the displacement of the direct path. Rows of trees and lavender fill the terrace, with a stone bridge and hills beyond it.</p>
         </description>
       </image>
     </figure>
@@ -73,11 +59,20 @@
     <title>Office Hours</title>
 
     <!-- TODO: office hours. The MATH 13 syllabus has a table of days, times
-         and places here. Its picture shows a calculus surface, so it was not
-         kept. -->
+         and places here. -->
     <p>
       To be added.
     </p>
+
+    <figure xml:id="fig-office-hours">
+      <caption>At office hours, a student explains how the same arrow can have coordinates <m>(2,1)</m> in the standard basis and <m>(1,1)</m> in the ordered basis <m>(\vec{e}_1,\vec{e}_1+\vec{e}_2)</m>.</caption>
+      <image source="math53-office-hours.png" width="80%">
+        <shortdescription>One vector has coordinates (2, 1) on a square grid and (1, 1) on an oblique grid as a student explains at the board.</shortdescription>
+        <description>
+          <p>Two diagrams on the whiteboard show the same wine-colored arrow at the same scale. On the square grid, the components take two units to the right and one up. On the oblique grid, one step goes right and a second step goes diagonally one unit right and one up. Each route reaches the tip of the same vector. The equation below the graphs reads <m>\vec{v}=2\vec{e}_1+\vec{e}_2=\vec{e}_1+(\vec{e}_1+\vec{e}_2)</m>.</p>
+        </description>
+      </image>
+    </figure>
 
     <p>
       Extra appointments can be requested, as explained in
