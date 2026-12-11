@@ -4,11 +4,13 @@
 
   <introduction>
     <figure xml:id="fig-topics">
-      <caption>Welcome to MATH 53.</caption>
-      <image source="math53-course-tour.jpg" width="92%">
-        <shortdescription>MATH 53, Linear Algebra. A gold diagonal and a brick path along two orchard edges connect the same gate and fountain.</shortdescription>
+      <caption>MATH 53 at a glance.</caption>
+      <image source="math53-at-a-glance.jpg" width="100%">
+        <shortdescription>MATH 53 at a glance: an instructor at a whiteboard with a small sketch for each chapter, and the matrix of a linear transformation drawn large.</shortdescription>
         <description>
-          <p>A guide welcomes students at a garden gate. A gold path crosses the orchard directly to a stone fountain. A brick path follows two adjoining edges of the orchard, turns once, and reaches the same fountain. Placing the two brick-path displacements head to tail gives the displacement of the direct path. Rows of trees and lavender fill the terrace, with a stone bridge and hills beyond it.</p>
+          <p>An illustrated instructor in an olive sweater, with a leather bag on his shoulder, smiles and holds a wine-colored marker beside a whiteboard titled <q>MATH 53 at a glance.</q></p>
+          <p>The top half of the board is Chapter 7, Vector spaces, in two diagrams. The first, <q>Coordinate isomorphisms,</q> is a square of arrows: a transformation <m>S</m> goes from <m>\mathbb{P}_2</m> to <m>\mathbb{M}_{22}</m> along the top, vertical arrows join <m>\mathbb{P}_2</m> with <m>\mathbb{R}^3</m> and <m>\mathbb{M}_{22}</m> with <m>\mathbb{R}^4</m>, and a matrix transformation goes from <m>\mathbb{R}^3</m> to <m>\mathbb{R}^4</m> along the bottom. The second, <q>Finding the matrix,</q> follows the basis <m>1, x, x^2</m>. The coordinate mapping <m>[\,\cdot\,]_{\mathcal{B}}</m> sends these to <m>(1,0,0)</m>, <m>(0,1,0)</m>, and <m>(0,0,1)</m>. The transformation <m>S</m> sends them to matrices <m>M_0, M_1, M_2</m>, whose coordinate vectors under <m>[\,\cdot\,]_{\mathcal{B}_2}</m> are <m>(1,-1,1,0)</m>, <m>(0,1,1,1)</m>, and <m>(1,0,0,1)</m>. The matrix <m>A_2</m> sends each standard vector to the matching coordinate vector, so these are its columns.</p>
+          <p>The bottom half has one small sketch for each of the other chapters. 1, Linear systems: two lines crossing at one point. 2, Vectors: vectors <m>u</m> and <m>v</m> and their sum along the diagonal of the parallelogram they span. 3, Linear maps: a square sheared sideways into a parallelogram. 4, Matrix algebra: the letter F and three copies of it, sheared and rotated. 5, Subspaces and bases: a plane through the origin spanned by <m>u</m> and <m>v</m>. 6, Determinants: a parallelogram of area 5. 8, Eigenvectors: a vector <m>v</m> and <m>Av = 2v</m> on the same line through the origin. 9, Spectral applications: a two-state Markov chain, which moves from A to B with probability 1, and from B returns to A with probability <m>1/4</m> or stays at B with probability <m>3/4</m>. 10, Orthogonality: a vector <m>b</m> dropped perpendicularly onto a line, with a right-angle mark at the foot.</p>
         </description>
       </image>
     </figure>

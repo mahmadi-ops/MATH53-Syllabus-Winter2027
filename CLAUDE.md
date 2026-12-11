@@ -68,7 +68,9 @@ Same theme (denver), font (TeX Gyre Pagella) and colors (olive #4A5D23, wine
 copied from the notes. The pictures are the five
 `assets/math53-*` illustrations that the instructor supplied (Dec 10, 2026),
 with his captions and descriptions, and the textbook cover from his Spring 2026
-syllabus. He wants only these: do not add other figures.
+syllabus. On Dec 11, 2026 he replaced the first one (the course tour) with
+`math53-at-a-glance.jpg`, caption "MATH 53 at a glance." He wants only these:
+do not add other figures.
 
 Validate any edit with `xmllint --noout source/<file>.ptx` before
 committing; publishing happens when the change reaches `main`.
