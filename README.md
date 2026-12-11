@@ -28,7 +28,7 @@ All content lives in `source/`:
 | `source/frontmatter.ptx` | Author block and the abstract (with the PDF link) |
 | `source/course-info.ptx` | Course details, office hours |
 | `source/materials.ptx` | Textbook and lecture notes |
-| `source/grading.ptx` | Course components, topics for the exams with textbook sections, grade calculator, and letter grades |
+| `source/grading.ptx` | Course components, the session map of topics with textbook sections, grade calculator, and letter grades |
 | `source/assignments.ptx` | Assignments, Gradescope submission, and the group mini-project |
 | `source/schedule.ptx` | Winter 2027 calendar and important dates |
 | `source/learning-objectives.ptx` | Overall goals and the goals of each chapter |
@@ -37,6 +37,7 @@ All content lives in `source/`:
 | `source/ai-policy.ptx` | AI policy |
 | `source/faq.ptx` | Frequently asked questions |
 | `source/university-policies.ptx` | University policy statements |
+| `xsl/print.xsl` | Draws the session map in the PDF (the site draws it with `assets/custom.css`) |
 
 Anything still to be filled in is marked with a `TODO` comment in the
 source and shows up as "To be added" in the output.

@@ -8,13 +8,16 @@
 <!-- assets/fonts/ (GitHub's build machine need not have the font), and    -->
 <!-- links in the notes' olive. Do not load mathpazo here: its fonts are   -->
 <!-- missing on that machine, and the PDF, and so the site, would fail.    -->
+<!-- xsl/print.xsl draws the session map of the topics list in the PDF; it -->
+<!-- needs the package multicol, loaded below.                             -->
 <project ptx-version="2">
   <targets>
     <target name="web" format="html">
       <stringparams html.css.extra="external/custom.css" html.js.extra="external/custom.js" />
     </target>
-    <target name="print" format="pdf" output-filename="math53-syllabus-winter2027.pdf">
+    <target name="print" format="pdf" output-filename="math53-syllabus-winter2027.pdf" xsl="print.xsl">
       <stringparams latex.preamble.late="\IfFileExists{external/fonts/texgyrepagella-regular.otf}{\setmainfont{texgyrepagella}[Path=external/fonts/, Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]}{}
+        \usepackage{multicol}
         \definecolor{bookolive}{HTML}{4A5D23}
         \hypersetup{colorlinks=true, linkcolor=bookolive, citecolor=bookolive, filecolor=bookolive, urlcolor=bookolive}" />
     </target>

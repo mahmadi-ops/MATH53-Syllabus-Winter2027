@@ -123,3 +123,179 @@ html:root:not(.dark-mode) .ptx-content dl > dt {
 
 /* The dates in the calendar stay on one line. */
 #table-calendar td:nth-child(2) { white-space: nowrap; }
+
+/* ------------------------------------------------------------------ *
+ * Session map ("Tentative List of Topics for the Exams")               *
+ * In the source the map is an ordinary list, #session-map: a chapter   *
+ * is an item, and its sessions, exams and days off are the items of    *
+ * the list inside it. That list is what a screen reader reads, and     *
+ * what shows if this file does not load. The rules below only draw it: *
+ * a circle for the title, a bar for each chapter, a box for each       *
+ * session on a line that runs down from the chapter, black for the     *
+ * exams, dashes for what is not scheduled. The ids say what an item    *
+ * is: map-ch-N, map-s-N, map-exam-N, map-off-N, map-app-N. Every text  *
+ * color here has a contrast of at least 4.5 to 1 with its background.  *
+ * The PDF draws the same list with xsl/print.xsl.                      *
+ * ------------------------------------------------------------------ */
+#session-map-hub {
+    box-sizing: border-box;
+    width: 200px;
+    height: 200px;
+    margin: 26px auto 24px;
+    padding: 20px;
+    border-radius: 50%;
+    background: #5E011C;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+#session-map-hub em.alert {
+    display: block;
+    margin-bottom: 8px;
+    color: #fff;
+    font-size: 1.3rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.12;
+}
+#session-map-hub em.emphasis { font-size: 0.92rem; line-height: 1.25; }
+#session-map-hub .autopermalink,
+#session-map .autopermalink { display: none; }
+
+#session-map,
+#session-map ul { list-style: none; margin: 0; padding: 0; }
+.ptx-content #session-map li { margin: 0; }
+.ptx-content #session-map > li { margin-bottom: 22px; }
+.ptx-content #session-map .para { margin: 0; }
+#session-map mjx-container { color: inherit; }
+
+/* A chapter and its three colors: the bar, the text, the fill of a box. */
+#session-map > li {
+    --u: #4A5D23; --u-ink: #3A4A1C; --u-bg: #EDF0E6;
+    break-inside: avoid;
+}
+#session-map > li:nth-child(3n+2) { --u: #876801; --u-ink: #6B5200; --u-bg: #FBF7E8; }
+#session-map > li:nth-child(3n)   { --u: #5E011C; --u-ink: #5E011C; --u-bg: #F9F3F4; }
+#session-map > li#map-applications { --u: #8A8A80; --u-ink: #5D5D55; --u-bg: #fff; }
+
+#session-map > li > .para {
+    padding: 8px 12px 9px;
+    border-radius: 4px;
+    background: var(--u);
+    color: #fff;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.ptx-content #session-map > li > .para a {
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+.ptx-content #session-map > li > .para a:hover { text-decoration-thickness: 2px; }
+#session-map > li > .para em.emphasis {
+    margin-left: 6px;
+    font-size: 0.84em;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+/* The sessions of a chapter, on a line that runs down from its bar. */
+#session-map > li > ul {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 9px;
+    margin-left: 13px;
+    padding: 10px 0 0 18px;
+    border-left: 2px solid var(--u);
+}
+#session-map > li > ul > li {
+    position: relative;
+    padding: 7px 12px 9px;
+    border: 1px solid var(--u);
+    border-radius: 4px;
+    background: var(--u-bg);
+    color: #1c1c1a;
+    font-size: 0.95em;
+    line-height: 1.3;
+}
+#session-map > li > ul > li[id^="map-s-"]::before {
+    content: "";
+    position: absolute;
+    left: -19px;
+    top: 17px;
+    width: 18px;
+    border-top: 2px solid var(--u);
+}
+#session-map li[id^="map-s-"] > .para:first-child {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 3px 9px;
+    margin-bottom: 3px;
+    color: var(--u-ink);
+}
+#session-map li[id^="map-s-"] > .para:first-child em.emphasis { font-style: normal; font-weight: 700; }
+#session-map li[id^="map-s-"] > .para ~ .para { margin-top: 4px; }
+.ptx-content #session-map li[id^="map-s-"] a {
+    color: var(--u-ink);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+.ptx-content #session-map li[id^="map-s-"] a:hover { text-decoration-thickness: 2px; }
+
+/* A label in a session heading, and the wine frame of its session. */
+#session-map li[id^="map-s-"] em.alert,
+#session-map li[id^="map-app-"] em.emphasis {
+    display: inline-block;
+    padding: 0 9px;
+    border: 1px solid #5E011C;
+    border-radius: 999px;
+    font-size: 0.78em;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+#session-map li[id^="map-s-"] em.alert { background: #5E011C; color: #fff; }
+#session-map li[id^="map-app-"] em.emphasis { background: #fff; color: #5E011C; margin-right: 3px; }
+#session-map li[id^="map-s-"]:has(> .para:first-child > em.alert) { box-shadow: 0 0 0 2px #5E011C; }
+
+/* An exam is black; a day without new topics has a dashed outline. */
+#session-map > li > ul > li[id^="map-exam"],
+#session-map > li > ul > li[id^="map-off"] {
+    align-self: flex-start;
+    padding: 3px 14px;
+    border-radius: 999px;
+    font-size: 0.88em;
+    line-height: 1.3;
+}
+#session-map > li > ul > li[id^="map-exam"] { border-color: #000; background: #000; color: #fff; font-weight: 700; }
+#session-map li[id^="map-exam"] em.alert { color: #fff; font-style: normal; }
+#session-map > li > ul > li[id^="map-off"] { border: 1px dashed #8A8A80; background: #fff; color: #5D5D55; }
+html.dark-mode #session-map > li > ul > li[id^="map-exam"] { border-color: #c9c9c9; }
+
+/* The applications: not scheduled, so dashed, and one box for all of them. */
+#session-map > li#map-applications > .para { border: 1.5px dashed #8A8A80; background: #fff; color: #5D5D55; }
+#session-map > li#map-applications > ul {
+    gap: 6px;
+    margin: 9px 0 0 31px;
+    padding: 9px 12px 10px;
+    border: 1.5px dashed #8A8A80;
+    border-radius: 4px;
+    background: #fff;
+}
+#session-map > li#map-applications > ul > li { padding: 0; border: 0; background: none; }
+.ptx-content #session-map li[id^="map-app-"] a { color: #5D5D55; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Where there is room, the chapters stand in two columns, read down the
+   left one and then down the right one. */
+@media screen and (min-width: 1000px) {
+    #session-map { columns: 2; column-gap: 26px; }
+}

@@ -34,13 +34,32 @@ goals and the textbook come from the Spring 2026 MATH 53 syllabus.
   (`source/assignments.ptx`). If it counts, `table-components`, the subsection
   `grade-calculator` and the calculator itself change too.
 
-## Topics tables (`exam-topics` in `source/grading.ptx`)
+## Session map (`exam-topics` in `source/grading.ptx`)
 
-Each row links a section of the notes (https://mahmadi-ops.github.io/MATH-53/)
-and names the matching sections of Lay, Lay and McDonald, 6th edition. If a
-section of the notes is renumbered or renamed, change its row. Once the notes
-are released section by section, links to later sections answer 404 until then;
-"Textbook and Lecture Notes" tells students so.
+The topics are one list, `session-map` (with the paragraph `session-map-hub`
+above it): a chapter is an item, and its sessions, exams and days off are the
+items of the list inside it; the applications are the last item. The list is
+the content and the only place to edit. The site draws it as a map with
+`assets/custom.css` ("Session map"), the PDF with `xsl/print.xsl`, which
+`project.ptx` names for the print target. Both go by the `xml:id` values:
+`map-ch-N` chapter, `map-s-N` session, `map-exam-N` exam, `map-off-N` day
+without new topics, `map-app-N` application. In a session, the first paragraph
+is the heading and every other paragraph is one topic.
+
+Each topic links a section of the notes (https://mahmadi-ops.github.io/MATH-53/)
+and names, in parentheses, the matching sections of Lay, Lay and McDonald, 6th
+edition; "Textbook and Lecture Notes" and "More Specific Goals" send students
+here for that. If a section of the notes is renumbered or renamed, change it in
+the list. Once the notes are released section by section, links to later
+sections answer 404 until then; "Textbook and Lecture Notes" tells students so.
+
+The map came from the instructor's 24-session plan (Dec 11, 2026): no
+application is scheduled ("to do if there is time", each with the exam it could
+come before), exams are black, Exam #1 covers Chapters 1 and 2, Exam #2
+Chapters 3 to 5, Exam #3 Chapters 6 to 8, and Chapter 10 is for the final.
+
+Accessibility: keep it a list (no picture of the map), keep the links
+underlined, and keep every text color at a contrast of 4.5 to 1 or more.
 
 ## Look
 
