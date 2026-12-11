@@ -17,7 +17,6 @@
     <xi:include href="./grading.ptx" />
     <xi:include href="./assignments.ptx" />
     <xi:include href="./schedule.ptx" />
-    <xi:include href="./learning-objectives.ptx" />
     <xi:include href="./resources.ptx" />
     <xi:include href="./policies.ptx" />
     <xi:include href="./ai-policy.ptx" />

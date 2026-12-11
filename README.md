@@ -31,7 +31,6 @@ All content lives in `source/`:
 | `source/grading.ptx` | Course components, the session map of topics with textbook sections, grade calculator, and letter grades |
 | `source/assignments.ptx` | Assignments, Gradescope submission, and the group mini-project |
 | `source/schedule.ptx` | Winter 2027 calendar and important dates |
-| `source/learning-objectives.ptx` | Overall goals and the goals of each chapter |
 | `source/resources.ptx` | Mathematics Learning Center |
 | `source/policies.ptx` | Preserving the course's integrity |
 | `source/ai-policy.ptx` | AI policy |
