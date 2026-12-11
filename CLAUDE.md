@@ -28,8 +28,9 @@ goals and the textbook come from the Spring 2026 MATH 53 syllabus.
 
 ## Still to be added (marked `TODO` in the source)
 
-- The office hours (`source/course-info.ptx`). The room, O'Connor Hall 105, was
-  given by the instructor on Dec 10, 2026.
+- The Zoom link for the office hours (`source/course-info.ptx`). The office
+  hours themselves (Zoom, Tuesdays and Thursdays, 10:30 to 11:30 AM) were given
+  by the instructor on Dec 11, 2026; the room, O'Connor Hall 105, on Dec 10.
 - How to sign up for the mini-project, and what it is worth
   (`source/assignments.ptx`). If it counts, `table-components`, the subsection
   `grade-calculator` and the calculator itself change too.
