@@ -10,8 +10,11 @@ unless the instructor asks.
 
 This repo began (Dec 2026) as a copy of the Winter 2027 MATH 13 syllabus,
 `mahmadi-ops/MATH13-Syllabus-Winter2027`, which is not edited from here. The
-textbook comes from the Spring 2026 MATH 53 syllabus. The section "Course
-Goals" was removed at the instructor's request on Dec 11, 2026.
+goals and the textbook come from the Spring 2026 MATH 53 syllabus. The section
+"Course Goals" was removed at the instructor's request on Dec 11, 2026, and put
+back unchanged on Dec 16, 2026, also at the instructor's request: the Provost's
+teaching expectations list learning outcomes among what every syllabus must
+have.
 
 ## Facts and where they come from
 
@@ -50,7 +53,7 @@ is the heading and every other paragraph is one topic.
 
 Each topic links a section of the notes (https://mahmadi-ops.github.io/MATH-53/)
 and names, in parentheses, the matching sections of Lay, Lay and McDonald, 6th
-edition; "Textbook and Lecture Notes" sends students
+edition; "Textbook and Lecture Notes" and "More Specific Goals" send students
 here for that. If a section of the notes is renumbered or renamed, change it in
 the list. Once the notes are released section by section, links to later
 sections answer 404 until then; "Textbook and Lecture Notes" tells students so.
