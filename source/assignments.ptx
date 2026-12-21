@@ -124,48 +124,4 @@
       </ul>
     </p>
   </subsection>
-
-  <subsection xml:id="mini-project">
-    <title>Group Mini-Project</title>
-
-    <p>
-      <ul>
-        <li>
-          <p>
-            You will work on one project in a <alert>group of five</alert>.
-            There are six to choose from; see the
-            <url href="https://mahmadi-ops.github.io/MATH-53/projects/math53-projects.html">MATH 53 mini-projects</url>.
-          </p>
-        </li>
-        <li>
-          <p>
-            A project takes about one hour per student. You start together,
-            each member leads one part, and you finish together.
-          </p>
-        </li>
-        <li>
-          <p>
-            The project is due on <alert>Friday, March 12</alert>, the last day
-            of classes.
-          </p>
-        </li>
-        <li>
-          <p>
-            One member uploads the group's work to Gradescope as a single PDF
-            file and adds the other members to the submission. The whole group
-            gets one mark.
-          </p>
-        </li>
-        <li>
-          <!-- TODO: how to sign up, and what the mini-project is worth. If it
-               counts, change table-components, grade-calculator and
-               assets/grade-calculator.html as well. -->
-          <p>
-            How to sign up, and how the project counts toward your grade: to be
-            added.
-          </p>
-        </li>
-      </ul>
-    </p>
-  </subsection>
 </section>

@@ -29,7 +29,7 @@ All content lives in `source/`:
 | `source/course-info.ptx` | Course details, office hours |
 | `source/materials.ptx` | Textbook and lecture notes |
 | `source/grading.ptx` | Course components, the session map of topics with textbook sections, grade calculator, and letter grades |
-| `source/assignments.ptx` | Assignments, Gradescope submission, and the group mini-project |
+| `source/assignments.ptx` | Assignments and Gradescope submission |
 | `source/schedule.ptx` | Winter 2027 calendar and important dates |
 | `source/resources.ptx` | Mathematics Learning Center |
 | `source/policies.ptx` | Preserving the course's integrity |

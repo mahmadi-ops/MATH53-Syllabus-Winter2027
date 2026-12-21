@@ -32,9 +32,23 @@ Goals" was removed at the instructor's request on Dec 11, 2026.
 - The Zoom link for the office hours (`source/course-info.ptx`). The office
   hours themselves (Zoom, Tuesdays and Thursdays, 10:30 to 11:30 AM) were given
   by the instructor on Dec 11, 2026; the room, O'Connor Hall 105, on Dec 10.
-- How to sign up for the mini-project, and what it is worth
-  (`source/assignments.ptx`). If it counts, `table-components`, the subsection
-  `grade-calculator` and the calculator itself change too.
+
+## Hidden for now: the mini-project
+
+At the instructor's request (Dec 21, 2026) the syllabus does not mention the
+mini-project until he has decided how to run it. Do not bring it back, in any
+section, before he says so. Three places had it, last in commit `b2ed94f`; see
+them with `git show b2ed94f:source/<file>`:
+
+- `source/assignments.ptx`: the subsection `mini-project`, "Group
+  Mini-Project", after `gradescope`.
+- `source/schedule.ptx`: week 10, "classes end; group mini-project due".
+- `source/policies.ptx`: the first item, "The ten written assignments are
+  individual assignments; only the mini-project is group work."
+
+When it returns, how to sign up and what it is worth must be settled. If it
+counts, `table-components`, the subsection `grade-calculator` and the
+calculator itself change too.
 
 ## Session map (`exam-topics` in `source/grading.ptx`)
 
